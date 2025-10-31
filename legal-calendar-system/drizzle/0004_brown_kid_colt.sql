@@ -1,0 +1,1 @@
+ALTER TABLE `cases` MODIFY COLUMN `status` enum('active','pending','closed','archived','appeal','decided','suspended','cassation','canceled') NOT NULL DEFAULT 'active';

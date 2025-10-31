@@ -1,0 +1,1 @@
+ALTER TABLE `documents` MODIFY COLUMN `documentType` enum('memorandum','document','notification','expert_report','contract','evidence','correspondence','court_filing','judgment','poa','trade_license','other') NOT NULL;

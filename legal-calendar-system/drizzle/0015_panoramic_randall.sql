@@ -1,0 +1,2 @@
+ALTER TABLE `cases` ADD `caseStage` enum('under_preparation','first_instance','appeal','execution','cassation','other') DEFAULT 'under_preparation' NOT NULL;--> statement-breakpoint
+ALTER TABLE `cases` ADD `customCaseStage` varchar(255);

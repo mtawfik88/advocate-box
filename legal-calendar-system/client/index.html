@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <link rel="icon" type="image/png" href="%VITE_APP_LOGO%" />
+    <link rel="apple-touch-icon" href="%VITE_APP_LOGO%" />
+    <title>%VITE_APP_TITLE%</title>
+    <!-- Add Google Fonts here, example:
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    -->
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Remove Manus badge - simple and direct approach
+      function removeManusBadge() {
+        document.querySelectorAll('a, div, footer, span, button, section, aside').forEach(el => {
+          if (el.textContent && el.textContent.toLowerCase().includes('made with manus')) {
+            el.remove();
+          }
+          if (el.textContent && el.textContent.toLowerCase().includes('manus')) {
+            // Also remove parent if it's a small container
+            if (el.parentElement && el.parentElement.children.length === 1) {
+              el.parentElement.remove();
+            } else {
+              el.remove();
+            }
+          }
+        });
+        
+        // Remove tooltips
+        document.querySelectorAll('[role="tooltip"], [class*="tooltip"], [class*="Tooltip"]').forEach(el => {
+          el.remove();
+        });
+      }
+      
+      // Run on load
+      window.addEventListener('load', removeManusBadge);
+      
+      // Run after a delay
+      setTimeout(removeManusBadge, 500);
+      setTimeout(removeManusBadge, 1000);
+      setTimeout(removeManusBadge, 2000);
+      
+      // Watch for changes
+      const observer = new MutationObserver(removeManusBadge);
+      if (document.body) {
+        observer.observe(document.body, { childList: true, subtree: true });
+      }
+      
+      // Periodic cleanup
+      setInterval(removeManusBadge, 1000);
+    </script>
+    <script
+      defer
+      src="%VITE_ANALYTICS_ENDPOINT%/umami"
+      data-website-id="%VITE_ANALYTICS_WEBSITE_ID%"></script>
+  </body>
+
+</html>

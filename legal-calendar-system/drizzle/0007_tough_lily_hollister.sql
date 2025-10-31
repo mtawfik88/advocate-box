@@ -1,0 +1,1 @@
+ALTER TABLE `cases` ADD `collectedAmount` decimal(15,2) DEFAULT '0';

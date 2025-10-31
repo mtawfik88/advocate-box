@@ -1,0 +1,13 @@
+{
+  "query": "SELECT COUNT(*) as user_count FROM users;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46uxnThyoqwc4oR.97664f498de2 --database 6vaYFnPkfnJ29QX2c8vWxd --execute SELECT COUNT(*) as user_count FROM users;",
+  "rows": [
+    {
+      "user_count": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "user_count\n1\n",
+  "stderr": "",
+  "execution_time_ms": 1493
+}

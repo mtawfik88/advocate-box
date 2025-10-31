@@ -1,0 +1,1 @@
+ALTER TABLE `cases` ADD `currency` varchar(10);

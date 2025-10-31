@@ -1,0 +1,1 @@
+ALTER TABLE `cases` ADD `claimAmount` decimal(15,2);

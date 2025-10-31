@@ -1,0 +1,1 @@
+ALTER TABLE `cases` MODIFY COLUMN `caseNumber` varchar(100);

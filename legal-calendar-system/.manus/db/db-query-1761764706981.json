@@ -1,0 +1,9 @@
+{
+  "query": "DROP TABLE IF EXISTS userSubscriptions, paymentHistory, caseExpenses, caseHistory, caseUpdates, cases, clientDocuments, clients, documents, draft_documents, events, generalWork, generalWorkDocuments, notes, reminders, subscriptionPlans, users, firms;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 46uxnThyoqwc4oR.97664f498de2 --database 6vaYFnPkfnJ29QX2c8vWxd --execute DROP TABLE IF EXISTS userSubscriptions, paymentHistory, caseExpenses, caseHistory, caseUpdates, cases, clientDocuments, clients, documents, draft_documents, events, generalWork, generalWorkDocuments, notes, reminders, subscriptionPlans, users, firms;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1836
+}

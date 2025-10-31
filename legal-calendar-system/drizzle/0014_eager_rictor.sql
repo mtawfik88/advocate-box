@@ -1,0 +1,1 @@
+ALTER TABLE `caseExpenses` MODIFY COLUMN `expenseType` enum('filing_registration_fees','expert_expenses','notification_expenses','petition_expenses','legal_notice_expenses','translation_fees','travel_expenses','witness_fees','bailiff_enforcement_fees','appeal_fees','consultation_fees','court_transcript_fees','document_preparation_fees','other') NOT NULL;

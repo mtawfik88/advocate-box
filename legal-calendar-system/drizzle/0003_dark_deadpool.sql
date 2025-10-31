@@ -1,0 +1,1 @@
+ALTER TABLE `cases` ADD `customCaseType` varchar(255);
